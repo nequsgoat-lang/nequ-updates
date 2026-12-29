@@ -2,6 +2,11 @@
     "versions_history":  [
                              {
                                  "changelog":  "Naprawiono Nequcord",
+                                 "version":  "1.0.87",
+                                 "release_date":  "2026-12-29"
+                             },
+                             {
+                                 "changelog":  "Fix: auto-wypakowanie OnlineFix RAR w Hydra Launcher",
                                  "version":  "1.0.82",
                                  "release_date":  "2026-12-12"
                              },
@@ -9,18 +14,13 @@
                                  "changelog":  "Fix: auto-wypakowanie OnlineFix RAR w Hydra Launcher",
                                  "version":  "1.0.78",
                                  "release_date":  "2026-12-12"
-                             },
-                             {
-                                 "changelog":  "Poprawki",
-                                 "version":  "1.0.76",
-                                 "release_date":  "2026-12-11"
                              }
                          ],
-    "release_date":  "2026-12-12",
+    "release_date":  "2026-12-29",
     "min_supported_version":  "1.0.0",
-    "sha256":  "7D38FC74A9240F6AACF776BC081E5F0115C55A049C54362A81F7AEA62B6445D7",
-    "latest_version":  "1.0.82",
-    "download_url":  "https://github.com/nequsgoat-lang/nequ-updates/releases/download/v1.0.0/NEQU-Setup-1.0.82.exe",
+    "sha256":  "068F674577F636D30C229E395720F1BB48B564D0F0F69C1650F75C5A4970BDA9",
+    "latest_version":  "1.0.87",
+    "download_url":  "https://github.com/nequsgoat-lang/nequ-updates/releases/download/v1.0.0/NEQU-Setup-1.0.87.exe",
     "file_size_mb":  103,
     "changelog":  "Naprawiono Nequcord",
     "is_mandatory":  false
