@@ -1,13 +1,18 @@
 {
-    "latest_version":  "1.0.89",
+    "latest_version":  "1.0.90",
     "release_date":  "2026-12-29",
     "min_supported_version":  "1.0.0",
     "is_mandatory":  false,
-    "changelog":  "Dodano automatyczne czyszczenie wiadomosci",
-    "download_url":  "https://github.com/nequsgoat-lang/nequ-updates/releases/download/v1.0.0/NEQU-Setup-1.0.89.exe",
+    "changelog":  "Naprawiono przeciaganie okna Discord",
+    "download_url":  "https://github.com/nequsgoat-lang/nequ-updates/releases/download/v1.0.0/NEQU-Setup-1.0.90.exe",
     "file_size_mb":  103,
-    "sha256":  "7BCFDA7C33CE64D0414B008391419EB31FE54AB2234F0635A305045506B16F2A",
+    "sha256":  "F4BFC606F1D58182D66F5905EE28269C88689B04059E5BFCC25C6ED5443D2285",
     "versions_history":  [
+                             {
+                                 "version":  "1.0.90",
+                                 "release_date":  "2026-12-29",
+                                 "changelog":  "Naprawiono przeciaganie okna Discord"
+                             },
                              {
                                  "version":  "1.0.89",
                                  "release_date":  "2026-12-29",
@@ -17,11 +22,6 @@
                                  "version":  "1.0.87",
                                  "release_date":  "2026-12-29",
                                  "changelog":  "Naprawiono Nequcord"
-                             },
-                             {
-                                 "version":  "1.0.82",
-                                 "release_date":  "2026-12-12",
-                                 "changelog":  "Fix: auto-wypakowanie OnlineFix RAR"
                              }
                          ]
 }
